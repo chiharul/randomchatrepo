@@ -1,0 +1,9 @@
+{
+  "name": "OutOfPocket",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/chiharul/randomchatrepo",
+  "description": "Your robot blurts out random, out-of-pocket lines from your local LM Studio model. Adjust wildness and interval with REPOConfig.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2305"
+  ]
+}
