@@ -1,0 +1,48 @@
+{
+  "name": "out-of-pocket",
+  "version": "0.1.0",
+  "description": "Asks your local LM Studio model for random, out-of-pocket remarks on a timer",
+  "author": {
+    "name": "chiharul"
+  },
+  "license": "MIT",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "wildness": {
+      "type": "string",
+      "title": "Wildness",
+      "description": "How unhinged the messages get",
+      "options": [
+        "mild",
+        "weird",
+        "unhinged",
+        "cosmic"
+      ],
+      "default": "unhinged"
+    },
+    "intervalMinutes": {
+      "type": "number",
+      "title": "Interval (minutes)",
+      "description": "Minutes between each message (0.25 minimum)",
+      "default": 5
+    },
+    "baseUrl": {
+      "type": "string",
+      "title": "LM Studio URL",
+      "description": "Base URL of the LM Studio OpenAI-compatible server",
+      "default": "http://localhost:1234/v1"
+    },
+    "model": {
+      "type": "string",
+      "title": "Model",
+      "description": "Model id to use; leave empty for whatever LM Studio has loaded",
+      "default": ""
+    },
+    "enabled": {
+      "type": "boolean",
+      "title": "Enabled",
+      "description": "Turn the random messages on or off",
+      "default": true
+    }
+  }
+}
